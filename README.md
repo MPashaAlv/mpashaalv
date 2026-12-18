@@ -30,18 +30,18 @@
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
 </p>
 
 **Databases:**
 <p>
   <img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
 </p>
 
 **UI/UX Design:**
 <p>
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
-  <img src="https://img.shields.io/badge/Framer-0055FF?style=for-the-badge&logo=framer&logoColor=white" alt="Framer" />
-  <img src="https://img.shields.io/badge/Relume-000000?style=for-the-badge&logo=abstract&logoColor=white" alt="Relume" />
 </p>
 
 **AI & LLM Assistants:**
@@ -50,8 +50,14 @@
   <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
   <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=google%20gemini&logoColor=white" alt="Gemini" />
   <img src="https://img.shields.io/badge/DeepSeek-0D66C2?style=for-the-badge" alt="DeepSeek" />
-  <img src="https://img.shields.io/badge/Grok-000000?style=for-the-badge&logo=x&logoColor=white" alt="Grok" />
-  <img src="https://img.shields.io/badge/Qwen-4B4B4B?style=for-the-badge" alt="Qwen" />
+  <img src="https://img.shields.io/badge/Manus_AI-111111?style=for-the-badge&logoColor=white" alt="Manus AI" />
+</p>
+
+**Agents:**
+<p>
+  <img src="https://img.shields.io/badge/Opencode-212121?style=for-the-badge&logoColor=white" alt="Opencode" />
+  <img src="https://img.shields.io/badge/Hermes_Agent-4A154B?style=for-the-badge&logoColor=white" alt="Hermes Agent" />
+  <img src="https://img.shields.io/badge/9router-0052CC?style=for-the-badge&logoColor=white" alt="9router" />
 </p>
 
 **Environment & Tools:**
