@@ -74,12 +74,29 @@
 
 ### 📁 Featured & Practice Projects
 
-| Project | Description | Tech Stack / Tools |
+<p align="center">
+  <a href="https://github.com/MPashaAlv/katalog-produk">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=MPashaAlv&repo=katalog-produk&theme=tokyonight&hide_border=true" alt="katalog-produk" />
+  </a>
+  <a href="https://github.com/MPashaAlv/kuliner_aceh_app">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=MPashaAlv&repo=kuliner_aceh_app&theme=tokyonight&hide_border=true" alt="kuliner_aceh_app" />
+  </a>
+</p>
+<p align="center">
+  <a href="https://github.com/MPashaAlv/nuansya_prototype">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=MPashaAlv&repo=nuansya_prototype&theme=tokyonight&hide_border=true" alt="nuansya_prototype" />
+  </a>
+  <a href="https://github.com/MPashaAlv/pemroweb-u3_pasha">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=MPashaAlv&repo=pemroweb-u3_pasha&theme=tokyonight&hide_border=true" alt="pemroweb-u3_pasha" />
+  </a>
+</p>
+
+| Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| 📱 **DompetKilat** | Cross-platform personal finance tracking application. | Flutter, Dart, Hive |
-| 🅿️ **ParkGo** | Digital parking management solution (Mobile App & Web Dashboard). | Figma, Flutter, PHP |
-| 🎨 **UI/UX App Redesign** | Wireframing, prototyping, and modern interface design layouts. | Figma, Relume |
-| 🗄️ **Campus DB App** | Basic backend development and database management practice. | Java, MySQL |
+| 🛍️ **[katalog-produk](https://github.com/MPashaAlv/katalog-produk)** | Aplikasi katalog produk mobile dengan CRUD penuh ke FakeStoreAPI: filter kategori, loading & empty state, retry, serta penanganan error timeout/offline/HTTP. | <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" /> <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Axios-5A29E4?style=flat-square&logo=axios&logoColor=white" alt="Axios" /> |
+| 🍲 **[kuliner_aceh_app](https://github.com/MPashaAlv/kuliner_aceh_app)** | Aplikasi katalog kuliner Aceh multi-layar: Stack Navigator (Home → Detail → Review), Bottom Tab Navigator, nested navigator, dan pengiriman parameter antar layar. | <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" /> <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/React_Navigation-6B52AE?style=flat-square&logo=react&logoColor=white" alt="React Navigation" /> |
+| 🎨 **[nuansya_prototype](https://github.com/MPashaAlv/nuansya_prototype)** | Prototipe UI mobile Nuansya — hasil konversi desain Figma menjadi kode web interaktif yang siap dipratinjau. | <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" /> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" /> <img src="https://img.shields.io/badge/MUI-007FFF?style=flat-square&logo=mui&logoColor=white" alt="MUI" /> <img src="https://img.shields.io/badge/Radix_UI-161618?style=flat-square&logo=radixui&logoColor=white" alt="Radix UI" /> |
+| 📝 **[pemroweb-u3_pasha](https://github.com/MPashaAlv/pemroweb-u3_pasha)** | Aplikasi web manajemen artikel: autentikasi (login/register), dashboard, CRUD artikel, dan halaman publik. | <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" /> <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" /> <img src="https://img.shields.io/badge/Blade-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Blade" /> <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" /> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" /> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" /> |
 
 ---
 
